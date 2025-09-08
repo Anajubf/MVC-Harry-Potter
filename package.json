@@ -1,0 +1,19 @@
+{
+  "name": "mvc-harry-potter",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["Harry Potter", "Node"],
+  "author": "Ana Julia",
+  "license": "MIT",
+  "description": "Atividade de Harry Potter com MVC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
